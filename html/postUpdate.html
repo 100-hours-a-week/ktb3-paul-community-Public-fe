@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>게시글 수정</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/post.css">
+</head>
+<body>
+
+<!-- 공통 헤더: 로고 + 프로필 드롭다운 트리거 (id 유지) -->
+<header class="app-header main-header">
+    <div class="header-inner">
+        <div class="header-logo">
+            <div class="header-logo-mark"></div>
+            <span class="header-logo-text">~~~~</span>
+        </div>
+
+        <div class="header-profile" id="headerProfileBtn">
+            <button class="header-profile-btn">
+                <span class="header-profile-circle"></span>
+                👤
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- 드롭다운 -->
+<div id="profileDropdown" class="profile-dropdown hidden">
+    <button class="dropdown-item" id="editInfoBtn">회원정보수정</button>
+    <button class="dropdown-item" id="editPwBtn">비밀번호수정</button>
+    <button class="dropdown-item" id="logoutBtn">로그아웃</button>
+</div>
+
+<div class="page-container">
+
+    <button id="backBtn" class="btn-outline" style="margin-bottom:10px;">← 뒤로가기</button>
+
+    <div class="post-detail-container">
+
+        <section class="post-header">
+            <div class="post-author">
+                <div class="post-author-avatar"></div>
+
+                <div class="post-header-text">
+                    <input id="postTitleInput"
+                           class="input-field"
+                           placeholder="제목을 입력하세요">
+                    <div class="post-header-meta">
+                        <span class="post-detail-writer"><span>작성자</span></span>
+                        <span class="post-detail-date"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="post-body">
+            <div class="post-image-area">
+                <p>현재 이미지</p>
+                <label for="postImageInput" class="btn-outline" style="margin-top:10px;">이미지 변경</label>
+                <input id="postImageInput" type="file" accept="image/*" class="hidden">
+            </div>
+
+            <div class="post-content-area">
+                <textarea id="postContentInput"
+                          class="textarea-field"
+                          placeholder="내용을 입력하세요"></textarea>
+            </div>
+        </section>
+
+    </div>
+
+    <div style="margin-top:18px; text-align:right;">
+        <button id="postUpdateBtn" class="btn-primary">게시글 수정하기</button>
+    </div>
+
+</div>
+
+<script src="../js/common.js"></script>
+<script src="../js/post_update.js"></script>
+
+</body>
+</html>

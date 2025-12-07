@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원정보 수정</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/user.css">
+</head>
+<body>
+
+<!-- 공통 헤더: 로고 + 프로필 드롭다운 트리거 (id 유지) -->
+<header class="app-header main-header">
+    <div class="header-inner">
+        <div class="header-logo">
+            <div class="header-logo-mark"></div>
+            <span class="header-logo-text">~~~~</span>
+        </div>
+
+        <div class="header-profile" id="headerProfileBtn">
+            <button class="header-profile-btn">
+                <span class="header-profile-circle"></span>
+                👤
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- 드롭다운 (id / 구조 그대로) -->
+<div id="profileDropdown" class="profile-dropdown hidden">
+    <button class="dropdown-item" id="editInfoBtn">회원정보수정</button>
+    <button class="dropdown-item" id="editPwBtn">비밀번호수정</button>
+    <button class="dropdown-item" id="logoutBtn">로그아웃</button>
+</div>
+
+<div class="user-container">
+
+    <div class="user-title">회원정보 수정</div>
+
+    <!-- 프로필 이미지 업로드 (id: profileImageInput) -->
+    <div class="profile-upload-block">
+        <label for="profileImageInput" class="profile-upload-circle">
+            <span class="profile-plus">변경</span>
+        </label>
+        <input id="profileImageInput" type="file" accept="image/*" class="hidden">
+        <p class="profile-hint">프로필 사진을 변경해보세요</p>
+    </div>
+
+    <!-- 입력 폼 -->
+    <div class="user-form join-form">
+
+        <!-- 이메일: 수정 불가 텍스트 (id: email) -->
+        <div class="input-group">
+            <label>이메일</label>
+            <div id="email" class="readonly-text">sample@email.com</div>
+        </div>
+
+        <!-- 닉네임: 수정 가능 (id: nicknameInput) -->
+        <div class="input-group">
+            <label>닉네임</label>
+            <input id="nicknameInput"  type="text" placeholder="닉네임을 입력하세요">
+            <div class="helper-text">* 커뮤니티에서 표시될 이름입니다.</div>
+        </div>
+
+    </div>
+
+    <!-- 버튼 영역: 수정 / 회원탈퇴 -->
+    <div class="update-button-row">
+        <button id="userUpdateBtn" class="btn-primary">수정하기</button>
+        <button id="withdrawBtn" class="user-sub-btn">회원 탈퇴</button>
+    </div>
+
+</div>
+
+<!-- 회원 탈퇴 모달 (id들 그대로) -->
+<div id="withdrawModal" class="modal-overlay hidden">
+    <div class="modal-box">
+        <h2 class="modal-title">회원탈퇴 하시겠습니까?</h2>
+        <p class="modal-desc">작성하신 게시글과 댓글이 삭제될 수 있습니다.</p>
+        <div class="modal-btn-row">
+            <button id="withdrawCancelBtn" class="modal-btn cancel">취소</button>
+            <button id="withdrawConfirmBtn" class="modal-btn confirm">탈퇴</button>
+        </div>
+    </div>
+</div>
+
+<script src="../js/common.js"></script>
+<script src="../js/user_update.js"></script>
+
+</body>
+</html>

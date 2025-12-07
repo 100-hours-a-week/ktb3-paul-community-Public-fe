@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>게시판 목록</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/post.css">
+</head>
+<body>
+
+<!-- 공통 헤더: 로고 + 프로필 드롭다운 트리거 (id 유지) -->
+<header class="app-header main-header">
+    <div class="header-inner">
+        <div class="header-logo">
+            <div class="header-logo-mark"></div>
+            <span class="header-logo-text">BookHub</span>
+        </div>
+
+        <div class="header-profile" id="headerProfileBtn">
+            <button class="header-profile-btn">
+                <span class="header-profile-circle"></span>
+                👤
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- 드롭다운 -->
+<div id="profileDropdown" class="profile-dropdown hidden">
+    <button class="dropdown-item" id="editInfoBtn">회원정보수정</button>
+    <button class="dropdown-item" id="editPwBtn">비밀번호수정</button>
+    <button class="dropdown-item" id="logoutBtn">로그아웃</button>
+</div>
+
+
+<div class="page-container">
+
+    <section class="post-list-header">
+        <div>
+            <p class="welcome-main">Welcome to <strong>BookHub</strong></p>
+            <p class="welcome-small"></p>
+        </div>
+        <button id="createPostBtn" class="btn-primary">새 글 쓰기</button>
+    </section>
+
+    <section id="postList" class="post-list">
+        <!-- JS가 post-item 계속 추가 -->
+    </section>
+
+</div>
+
+<script src="../js/post_list.js"></script>
+<script src="../js/common.js"></script>
+
+</body>
+</html>

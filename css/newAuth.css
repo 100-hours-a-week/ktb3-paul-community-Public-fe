@@ -1,0 +1,83 @@
+/* 로그인 전체 컨테이너 */
+.auth-container {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+    padding-top: 80px;
+    text-align: center;
+    color: #2C1B0F;
+}
+
+/* 로고 박스 */
+.login-logo-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+/* 로고 이미지 (우드톤 정사각형 placeholder) */
+.login-logo {
+    width: 120px;
+    height: 120px;
+    background: #A67C52;
+    border-radius: 10px;
+}
+
+/* 로그인 제목 */
+.login-title {
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #3E2723;
+}
+
+/* 입력 그룹 */
+.input-group {
+    margin-bottom: 12px;
+}
+
+/* 공통 입력 박스 */
+.input-field {
+    width: 100%;
+    height: 46px;
+    padding: 0 15px;
+    border: 2px solid #D2B48C;
+    border-radius: 8px;
+    background: #FFF8F0;
+    font-size: 15px;
+    outline: none;
+    color: #3E2723;
+}
+
+.input-field::placeholder {
+    color: #8D6E63;
+}
+
+/* 기본 버튼 (공통 버튼) */
+.btn-primary {
+    width: 100%;
+    height: 48px;
+    background: #C19A6B;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background: #A67C52;
+}
+
+/* 회원가입 텍스트 */
+.go-join {
+    margin-top: 18px;
+}
+
+.go-join a {
+    color: #6D4C41;
+    text-decoration: underline;
+    font-size: 14px;
+}

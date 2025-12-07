@@ -1,0 +1,255 @@
+/*******************************************
+ * 회원 관련 페이지 전용 스타일 (user.css)
+ * - header / dropdown / modal 은 common.css 사용
+ * - 이 파일은 입력폼, 버튼, 레이아웃만 담당
+ *******************************************/
+
+
+/* 공통 컨테이너 */
+.user-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+}
+
+
+/* 공통 타이틀 */
+.user-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #4A372A;
+    margin-bottom: 40px;
+}
+
+
+/*******************************************
+ * 입력 폼 (회원정보 수정 / 비밀번호 수정 / 회원가입 공통)
+ *******************************************/
+.user-form {
+    width: 330px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #4A372A;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 2px solid #D2B48C;
+    background: #FFF8F0;
+    font-size: 15px;
+    outline: none;
+    color: #3E2723;
+}
+
+.input-group input:focus {
+    border-color: #C49A6C;
+    box-shadow: 0 0 0 3px rgba(196,154,108,0.25);
+}
+
+.helper-text {
+    margin-top: 4px;
+    font-size: 12px;
+    color: #D67C7C;
+}
+
+
+/*******************************************
+ * 이메일 읽기 전용 박스 (회원정보 수정)
+ *******************************************/
+.readonly-text {
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: #FFF1E2;
+    border: 1px solid #E2D6CC;
+    font-size: 15px;
+    color: #4A372A;
+}
+
+
+/*******************************************
+ * 버튼
+ *******************************************/
+
+/* 메인 버튼 (수정하기, 가입하기 등) */
+.user-main-btn {
+    width: 330px;
+    margin-top: 26px;
+    padding: 12px;
+    font-size: 17px;
+    font-weight: 700;
+    border-radius: 12px;
+    border: none;
+    background: #B89ADB;
+    color: white;
+    cursor: pointer;
+}
+.user-main-btn:hover {
+    background: #A986CF;
+}
+
+/* 서브 버튼 (회원탈퇴) */
+.user-sub-btn {
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 1px solid #A1887F;
+    color: #3E2723;
+    background: white;
+    cursor: pointer;
+}
+.user-sub-btn:hover {
+    background: #F3E8D9;
+}
+
+/* 회원정보 수정 — 버튼 가로 배치 */
+.update-button-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+
+/*******************************************
+ * 회원정보 수정 — 프로필 이미지 업로드
+ *******************************************/
+.profile-upload-block {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-upload-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #F1DDC4;
+    border: 2px dashed #C49A6C;
+    cursor: pointer;
+}
+
+.profile-plus {
+    font-size: 20px;
+    color: #A36734;
+}
+
+.profile-hint {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #8B7462;
+}
+
+
+/*******************************************
+ * 회원가입 폼 공통
+ *******************************************/
+.join-form {
+    width: 330px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
+
+/* 회원정보 수정 버튼 정렬 */
+.update-button-row {
+    width: 330px;               /* 수정하기 버튼 폭에 맞춤 */
+    margin: 24px auto 0;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+
+/* 회원 탈퇴 버튼 — 컨셉 적용 */
+.user-sub-btn {
+    height: 48px;
+    min-width: 100px;
+    padding: 0 18px;
+    border-radius: 12px;
+
+    background: #FFF8F0;        /* 아이보리 톤 */
+    border: 2px solid #B18A63;  /* 우드톤 테두리 */
+    color: #6D4C41;             /* 진한 브라운 텍스트 */
+    font-size: 14px;
+    font-weight: 600;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.user-sub-btn:hover {
+    background: #F5E9DB;
+}
+
+
+
+
+
+/*******************************************
+ * 회원가입 페이지 전용 스타일 복구
+ *******************************************/
+
+/* 회원가입은 330px 고정 폼을 유지 */
+.user-container.join-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+/* 회원가입 입력폼 고정폭 */
+.join-form {
+    width: 330px !important;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* 입력창 폭을 통일하기 위해 override */
+.join-form .input-group input {
+    width: 100% !important;
+}
+
+/* 프로필 업로드도 중앙 정렬 유지 */
+.profile-upload-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 26px;
+}
+
+/* 버튼 영역도 중앙에서 330px로 제한 */
+.join-button-row {
+    width: 330px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+/* 회원가입 메인 버튼 */
+.join-submit-btn {
+    flex: 1;
+}
+
+/* 로그인 버튼 */
+.join-login-btn {
+    flex: 1;
+}
+

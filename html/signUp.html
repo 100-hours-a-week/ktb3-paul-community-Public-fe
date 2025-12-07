@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="../css/user.css">
+</head>
+<body>
+
+<header class="main-header">
+    <!-- 뒤로가기  -->
+    <button id="backBtn" class="back-btn">←</button>
+</header>
+
+
+<div class="user-container">
+
+    <h2 class="page-title">회원가입</h2>
+
+    <!-- 프로필 이미지 업로드 -->
+    <div class="profile-upload-block">
+        <label for="profileInput" class="profile-upload-circle">
+            <span class="profile-plus">＋</span>
+        </label>
+        <input id="profileInput" type="file" accept="image/*" class="hidden">
+        <p class="profile-hint">프로필 사진을 선택하세요</p>
+    </div>
+
+    <!-- 입력 폼 (id 이름 그대로) -->
+    <div class="user-form join-form">
+
+        <div class="input-group">
+            <label for="emailInput">이메일</label>
+            <input id="emailInput" type="text"  placeholder="이메일을 입력하세요">
+        </div>
+
+        <div class="input-group">
+            <label for="passwordInput">비밀번호</label>
+            <input id="passWordInput" type="password" placeholder="비밀번호를 입력하세요">
+        </div>
+
+        <div class="input-group">
+            <label for="passwordConfirmInput">비밀번호 확인</label>
+            <input id="passWordCheckInput" type="password" placeholder="비밀번호를 다시 입력하세요">
+        </div>
+
+        <div class="input-group">
+            <label for="nicknameInput">닉네임</label>
+            <input id="nicknameInput" type="text" placeholder="닉네임을 입력하세요">
+        </div>
+
+        <div class="input-group">
+            <label for="nicknameInput">유저모드</label>
+            <input id="userModeInput" type="text" placeholder="유저모드를 입력하세요">
+        </div>
+    
+    
+        <div class="join-button-row">
+            <button id="joinBtn" class="btn-primary">회원가입</button>
+            <button id="goToLoginBtn" class="btn-outline">로그인 하러가기</button>
+        </div>
+
+    </div>   
+
+</div>
+
+
+<script src="../js/common.js"></script>
+<script src="../js/user_join.js"></script>
+
+</body>
+</html>

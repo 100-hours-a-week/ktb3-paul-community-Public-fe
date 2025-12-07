@@ -1,0 +1,243 @@
+/* -----------------------------------------
+    COMMON.CSS — 공통 UI 전체 정리본
+------------------------------------------ */
+
+/* 공통 초기화 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+    background: #FFF7EE;
+    color: #3E2723;
+}
+
+/* 숨김 */
+.hidden {
+    display: none !important;
+}
+
+/* 링크 */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* -----------------------------------------
+    공통 헤더 (모든 페이지)
+------------------------------------------ */
+.app-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #FFF7EE;
+    padding: 12px 20px;
+    border-bottom: 1px solid #E5D8C8;
+}
+
+.header-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header-logo-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #C49A6C, #A6723A);
+}
+
+.header-logo-text {
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #4A372A;
+}
+
+/* 프로필 버튼 */
+.header-profile-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.header-profile-circle {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #D0B08A;
+    border: 2px solid #B18A63;
+}
+
+/* -----------------------------------------
+    프로필 드롭다운 (완전 통합)
+------------------------------------------ */
+.profile-dropdown {
+    position: absolute;
+    right: 20px;
+    top: 65px;
+    min-width: 160px;
+    padding: 6px 0;
+    background: #FFF4E8;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.dropdown-item {
+    width: 100%;
+    padding: 10px 16px;
+    background: transparent;
+    border: none;
+    text-align: left;
+    font-size: 14px;
+    cursor: pointer;
+    color: #4A372A;
+}
+
+.dropdown-item:hover {
+    background: rgba(196, 154, 108, 0.15);
+}
+
+/* -----------------------------------------
+    공통 컨테이너
+------------------------------------------ */
+.page-container,
+.user-container {
+    max-width: 960px;
+    margin: 30px auto 80px;
+    padding: 0 20px;
+}
+
+/* -----------------------------------------
+    공통 INPUT / TEXTAREA
+------------------------------------------ */
+.input-field,
+.textarea-field,
+.readonly-text {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #D2B48C;
+    background: #FFF8F0;
+    padding: 12px 14px;
+    font-size: 15px;
+    color: #4A372A;
+}
+
+.textarea-field {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.input-field::placeholder,
+.textarea-field::placeholder {
+    color: #A1887F;
+}
+
+.input-field:focus,
+.textarea-field:focus {
+    border-color: #C49A6C;
+    box-shadow: 0 0 0 3px rgba(196,154,108,0.27);
+}
+
+/* -----------------------------------------
+    공통 버튼
+------------------------------------------ */
+.btn-primary {
+    padding: 12px 20px;
+    border-radius: 999px;
+    border: none;
+    background: #C49A6C;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.btn-primary:hover {
+    background: #A8753B;
+}
+
+.btn-outline {
+    padding: 10px 16px;
+    border-radius: 999px;
+    border: 2px solid #C49A6C;
+    background: transparent;
+    color: #C49A6C;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-outline:hover {
+    background: rgba(196,154,108,0.1);
+}
+
+/* -----------------------------------------
+    모달 (공통)
+------------------------------------------ */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-box {
+    width: 360px;
+    padding: 26px;
+    background: #FFF8F0;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.25);
+}
+
+.modal-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.modal-desc {
+    font-size: 14px;
+    color: #6D4C41;
+    margin-bottom: 22px;
+}
+
+.modal-btn-row {
+    display: flex;
+    gap: 10px;
+}
+
+.modal-btn.cancel {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    background: #D7CCC8;
+    color: #4A372A;
+    border: none;
+    cursor: pointer;
+}
+
+.modal-btn.confirm {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    background: #C49A6C;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
